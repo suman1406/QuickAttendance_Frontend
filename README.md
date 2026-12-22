@@ -199,3 +199,22 @@ Reflecting on the project journey, we've gained insights that contribute to ongo
 - For the server code repository, visit [Server Code Repository](https://github.com/suman1406/quick_attendance_server_code).
 
 ---
+
+## Developer setup and code map
+
+This Flutter client is the companion to the [QuickAttendance backend](https://github.com/suman1406/quick_attendance_server_code), built as a collaborative academic project.
+
+```bash
+flutter pub get
+flutter run
+```
+
+Choose a supported device (camera permissions are required for QR scanning). Configure the development backend base address according to `lib/utils/api_constants.dart` before running.
+
+- `lib/auth/`: login, OTP and password recovery flows.
+- `lib/admin/` and `lib/professor/`: role-specific navigation.
+- `lib/attendance/`: camera scanner, attendance views and export.
+- `lib/class/`, `lib/course/`, `lib/student/` and related modules: record management.
+- `pubspec.yaml`: dependencies for HTTP, secure storage, scanner, spreadsheet and file operations.
+
+Published screenshots or demonstrations should contain synthetic records only. Availability of the historic deployment and production handling of real student data are not implied by this repository.
